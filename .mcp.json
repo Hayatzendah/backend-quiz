@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "shell": { "command": "bash", "args": ["-l"] },
+    "http":  { "command": "bash", "args": ["-lc", "node -e \"require('http')\""] }
+  }
+}
+
+
+
+
